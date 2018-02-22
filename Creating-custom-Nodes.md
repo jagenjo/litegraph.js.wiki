@@ -83,10 +83,10 @@ Value based
 - **onGetOutputs**: returns an array of possible outputs
 - **onPropertyChanged**: when a property is changed in the panel (return true to skip default behaviour)
 - **onSerialize**
+<br/><br/>
 
 
-And at last, we need to register our new Node class so it can be instanced onto a graph:
-
+At last, we need to register our new Node class so it can be instanced onto a graph:
 ```javascript
 //register in the system
 LiteGraph.registerNodeType("basic/sum", MyAddNode);
