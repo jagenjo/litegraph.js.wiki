@@ -1,5 +1,3 @@
-## How to code a new Node type
-
 Here is an example of how to build a node that sums two inputs:
 
 ```javascript
