@@ -1,4 +1,4 @@
-Here is an example of how to create a node ((doc)[https://htmlpreview.github.io/?https://raw.githubusercontent.com/jagenjo/litegraph.js/master/doc/classes/LGraphNode.html]) type that sums two inputs:
+Here is an example of how to create a node ([doc](https://htmlpreview.github.io/?https://raw.githubusercontent.com/jagenjo/litegraph.js/master/doc/classes/LGraphNode.html)) type that sums two inputs:
 
 ```javascript
 //node constructor class
