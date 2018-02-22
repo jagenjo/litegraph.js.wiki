@@ -1,5 +1,3 @@
-# First project #
-
 ## Installation ##
 ```
 npm install litegraph.js
