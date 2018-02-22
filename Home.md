@@ -7,5 +7,7 @@ It can be integrated easily in any existing web applications and graphs can be r
 
 ![Node Graph](https://raw.githubusercontent.com/jagenjo/litegraph.js/master/imgs/node_graph_example.PNG "WebGLStudio")
 
+Be sure to check the [[First Project]] page to learn more about how to add litegraph.js to your code
+
 
 
