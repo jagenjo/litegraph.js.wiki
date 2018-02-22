@@ -34,7 +34,7 @@ npm install litegraph.js
 </html>
 ```
 
-From this point you may check the list of available [[Node types]] or the guide to [[Create custom Nodes]].
+From this point you may check the list of available [[Node types]] or the guide to [[Creating custom Nodes]].
 
 
 For more info about methods and properties check the available [documentation](http://htmlpreview.github.io/?https://github.com/jagenjo/litegraph.js/master/doc/index.html).
