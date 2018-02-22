@@ -3,7 +3,6 @@ Here is an example of how to create a node type that sums two inputs:
 ```javascript
 //node constructor class
 function MyAddNode() {
-
     this.addInput("A", "number");
     this.addInput("B", "number");
     this.addOutput("A+B", "number");
@@ -26,3 +25,5 @@ MyAddNode.prototype.onExecute = function() {
 //register in the system
 LiteGraph.registerNodeType("basic/sum", MyAddNode);
 ```
+
+Here is a list of the supported methods and properties available:
