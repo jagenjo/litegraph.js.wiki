@@ -1,4 +1,11 @@
-## First project ##
+# First project #
+
+## Installation ##
+```
+npm install litegraph.js
+```
+
+## First Example ##
 
 ```html
 <html>
@@ -28,3 +35,5 @@
    </body>
 </html>
 ```
+
+From this point you may check the list of available [[Node types]] or the guide to [[Create custom Nodes]].
