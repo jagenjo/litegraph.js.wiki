@@ -26,4 +26,4 @@ MyAddNode.prototype.onExecute = function() {
 LiteGraph.registerNodeType("basic/sum", MyAddNode);
 ```
 
-Here is a list of the supported methods and properties available:
+Here is a list of the supported methods and properties for each node available:
