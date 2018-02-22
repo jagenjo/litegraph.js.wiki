@@ -2,6 +2,6 @@
 
 [[First Project]]
 
-[[Creating custom Nodes]]
+* [[Creating custom Nodes]]
 
-[[]]
+* [[Node Types]]
